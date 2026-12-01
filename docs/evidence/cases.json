@@ -1,0 +1,48 @@
+{
+  "project": "Bring My gpt back",
+  "presentation": "text_cases",
+  "status": "complete_for_requested_text_format",
+  "revision_date": "2026-12-01",
+  "cases": [
+    {
+      "id": "01",
+      "label": "登月体验",
+      "file": "docs/cases/01-moonshot-conversation.md",
+      "material_type": "historical_excerpt_and_summary",
+      "source_files": [
+        "skills/explore-together/references/dialogue-examples.md"
+      ],
+      "historical_verbatim_transcript": false,
+      "controlled_effect_test": false,
+      "sha256": "f6b8923e678e3260cbebc01c714405c8f04fa8a53695326c7959dff166be9148"
+    },
+    {
+      "id": "02",
+      "label": "使用技能前",
+      "file": "docs/cases/02-before-skills.md",
+      "material_type": "user_feedback_and_problem_summary",
+      "source_files": [
+        "skills/explore-together/references/dialogue-examples.md",
+        "skills/explore-together/SKILL.md",
+        "skills/research-before-create/SKILL.md"
+      ],
+      "historical_verbatim_transcript": false,
+      "controlled_effect_test": false,
+      "sha256": "7b6b828609d3c4dd467b65a40800572420254ebae98db6fbe5fb15a31688106b"
+    },
+    {
+      "id": "03",
+      "label": "使用技能后",
+      "file": "docs/cases/03-after-skills.md",
+      "material_type": "newly_written_method_demonstration",
+      "source_files": [
+        "skills/explore-together/references/dialogue-examples.md",
+        "skills/explore-together/SKILL.md",
+        "skills/research-before-create/SKILL.md"
+      ],
+      "historical_verbatim_transcript": false,
+      "controlled_effect_test": false,
+      "sha256": "55ab5a7db2293e8312f5a7292e129ec514349ed3bd14252abb8b4884502ce67d"
+    }
+  ]
+}

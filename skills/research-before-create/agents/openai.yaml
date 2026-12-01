@@ -1,0 +1,12 @@
+interface:
+  display_name: 先研后创
+  short_description: 先查真实案例、已有实现和约束，再形成有依据的创意、设计与方案
+  default_prompt: 请用 $research-before-create，先研究与当前任务有关的真实案例、已有实现和限制，再提出适合我的方案，并说明借鉴、调整与待验证部分。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - atlas
+  allow_implicit_invocation: true

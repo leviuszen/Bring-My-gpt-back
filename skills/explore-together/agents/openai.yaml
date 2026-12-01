@@ -1,0 +1,12 @@
+interface:
+  display_name: 共同探索
+  short_description: 在每个新对话中主动发现关系，通过多轮启发、假设、检验与修正，形成更清楚的新理解
+  default_prompt: 请使用 $explore-together 与我共同探索这个问题，主动发现新的联系，并根据我的反馈持续推演和修正。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - atlas

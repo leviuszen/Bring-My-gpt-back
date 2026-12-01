@@ -1,0 +1,57 @@
+{
+  "project": "Bring My gpt back",
+  "snapshot_date": "2026-12-01",
+  "source": "Public distribution: skill instructions unchanged, case details anonymized, and host labels trimmed",
+  "skills": [
+    {
+      "name": "explore-together",
+      "files": [
+        {
+          "path": "skills/explore-together/SKILL.md",
+          "bytes": 4868,
+          "sha256": "2bfeb8a1805903d370ef722099c6f1a1fb39592a9ed8099ecea7a060d8f6640f"
+        },
+        {
+          "path": "skills/explore-together/agents/openai.yaml",
+          "bytes": 477,
+          "sha256": "b995977d6ca2638545f51fa09c403230efca07c9db92c6846fcd2ae491f5e145"
+        },
+        {
+          "path": "skills/explore-together/assets/icon.svg",
+          "bytes": 667,
+          "sha256": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91"
+        },
+        {
+          "path": "skills/explore-together/references/dialogue-examples.md",
+          "bytes": 3910,
+          "sha256": "1bd6d0a1f188c30629885d0759073d9b88fa6be3214e285c1994a83147e59b07"
+        }
+      ]
+    },
+    {
+      "name": "research-before-create",
+      "files": [
+        {
+          "path": "skills/research-before-create/SKILL.md",
+          "bytes": 6000,
+          "sha256": "d710512e4e74b3960bed757fa3397d3039014779f05228d8395916839f1e31e5"
+        },
+        {
+          "path": "skills/research-before-create/agents/openai.yaml",
+          "bytes": 497,
+          "sha256": "78474eaa82b96feae83245a9efd7a1f95aa69dd5f1dc502822f3f30e6bae6077"
+        },
+        {
+          "path": "skills/research-before-create/assets/icon.svg",
+          "bytes": 420,
+          "sha256": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b"
+        },
+        {
+          "path": "skills/research-before-create/references/research-patterns.md",
+          "bytes": 5222,
+          "sha256": "04794e142af712db6f10d041b09d7fa14af65e0c1b30648e35f38402d5ebe460"
+        }
+      ]
+    }
+  ]
+}
