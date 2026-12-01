@@ -2,6 +2,23 @@
 
 先在一个真实任务里用起来，再决定要把这套协作方式放到哪些项目中。本仓库包含两个独立技能，复制或导入时保留各自的整个目录，尤其是 `references/` 中的材料。
 
+## ChatGPT 个性化设置
+
+在 ChatGPT 网页版里，打开 **头像菜单 → 设置 → 个性化**。如果头像菜单里已经有「个性化」，可以直接打开。下面是本项目推荐的六项设置，顺序与截图一致。
+
+| 中文界面 | English UI | 选择 / Set to |
+| --- | --- | --- |
+| 基础风格和语气 | Base style and tone | 天马行空 / Quirky |
+| 亲切程度 | Warmth | 增强 / More |
+| 热情程度 | Enthusiasm | 增强 / More |
+| 表情符号 | Emojis | 减弱 / Less |
+| 可视化回答 | Visual answers | 默认 / Default |
+| 标题和列表 | Headers and lists | 增强 / More |
+
+![ChatGPT 中文界面的六项设置，选择与上表一致](images/chatgpt-personalization-zh.png)
+
+这些选项调整的是回复的语气和呈现方式；要让助手使用本项目的协作方法，还需按下一节加载技能。如果只在 Codex 等其他环境使用技能，可以直接从下一节开始。设置入口也可参见 [OpenAI 的个性化说明](https://help.openai.com/en/articles/20001038-characteristics-in-chatgpt)。
+
 ## 1. 最快开始：让助手读取仓库中的文件
 
 把仓库解压到助手能读取的位置，然后发送下面这段话。路径以本仓库根目录为起点；在其他位置使用时，换成实际路径。

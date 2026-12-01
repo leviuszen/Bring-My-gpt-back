@@ -10,6 +10,12 @@ With GPT-5.5, I could start talking before I knew quite what I meant. Sometimes 
 
 **That’s what I mean by *Bring My gpt back*.** I don’t want to switch back to an older model. I want to be able to think out loud with GPT-6.2 and have it take the idea further with me. The two skills below are my attempt to make that happen.
 
+## Set up ChatGPT’s reply style
+
+In ChatGPT on the web, open your profile menu and go to **Settings → Personalization**. For this project, choose **Quirky** under **Base style and tone**. Set **Warmth**, **Enthusiasm**, and **Headers and lists** to **More**; set **Emojis** to **Less** and leave **Visual answers** at **Default**.
+
+You can check the [settings screenshot](docs/images/chatgpt-personalization-zh.png) or the [Chinese–English settings table](docs/installation.md#chatgpt-个性化设置). Then give ChatGPT the two skills below.
+
 ## The two skills
 
 | Skill | Purpose | When to use it |
