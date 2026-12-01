@@ -12,9 +12,10 @@
       "source_files": [
         "skills/explore-together/references/dialogue-examples.md"
       ],
+      "additional_source": "用户提供的 GPT 回顾，包含三种角色的提问与 Apple 开箱动作顺序；案例以第三人称整理。",
       "historical_verbatim_transcript": false,
       "controlled_effect_test": false,
-      "sha256": "f6b8923e678e3260cbebc01c714405c8f04fa8a53695326c7959dff166be9148"
+      "sha256": "01f48fd2c4cc754bdbe51a6c0ec377ddcbc5d3171d42a9de0933a26c23eaabc4"
     },
     {
       "id": "02",

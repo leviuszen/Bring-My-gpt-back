@@ -7,7 +7,7 @@
 - [`explore-together`](../skills/explore-together/SKILL.md)：共同探索。
 - [`research-before-create`](../skills/research-before-create/SKILL.md)：先研后创。
 
-每个技能均包含正文 `SKILL.md`、一个参考文件、`agents/openai.yaml` 和 `assets/icon.svg`。技能正文未改动；公开案例在保留原意的同时省略了原项目名和具体会话日期。
+每个技能均包含正文 `SKILL.md`、一个参考文件、`agents/openai.yaml` 和 `assets/icon.svg`。技能正文未改动；技能内的对话范例省略了原项目名和具体会话日期。
 
 [`skill-snapshot.json`](skill-snapshot.json) 保存每个文件的相对路径、字节数与 SHA-256，便于确认分发包的内容。它证明的是文件快照一致性，不表示在每种宿主中都已实测。
 
@@ -19,7 +19,7 @@
 
 本版按用户要求，以三篇文字替代原计划的截图：登月体验的历史摘要、促成技能的用户反馈与问题记录、按两个技能新写的方法示范。全文见 [`cases/README.md`](cases/README.md)。
 
-前两篇依据共同探索已收录的参考材料进行整理；第三篇在本次更新中编写，提问、追问和回答均为方法演示。它们的类型、依据和文件哈希记录于 [`evidence/cases.json`](evidence/cases.json)。不把示范归为历史使用后的实测记录。
+前两篇依据共同探索已收录的参考材料整理。[登月体验](cases/01-moonshot-conversation.md)另收录了用户提供的 GPT 回顾：三种角色的提问和 Apple 开箱动作顺序来自这份补充。案例沿用补充材料所给的月日，没有附上原始会话。第三篇的提问、追问和回答均为新写的方法演示。三篇的类型、依据和文件哈希记录于 [`evidence/cases.json`](evidence/cases.json)。
 
 ## 许可与外部参考
 
