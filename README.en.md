@@ -1,16 +1,14 @@
 # Bring My gpt back
 
-Help people and AI think a problem through together, then finish the work they have agreed to do.
+I want my conversations with GPT-6.2 to have what I valued in GPT-5.5: deeper thinking and an easy back-and-forth.
 
 [中文](README.md) · [Getting started](docs/installation.md) · [Trying the skills](docs/try-it.md) · [Why this project exists](docs/why-this-exists.md) · [Three written cases](docs/cases/README.md)
 
-## What we want to bring back
+## What I want back
 
-Some conversations are worth continuing. You bring an unfinished idea. The assistant notices a useful relationship and offers an explanation worth developing. You add an example or correct a premise, and the next response changes accordingly. Over several turns, the understanding moves beyond the original question.
+With GPT-5.5, I could start talking before I knew quite what I meant. Sometimes I’d share half an idea and it would point out a connection I hadn’t seen. If I said, “What I actually care about is…,” it could pick up on the shift and follow that thread with me. Often it was the conversation itself that helped me figure out what I wanted to ask.
 
-**Bring My gpt back captures that way of working in two reusable skills.** The focus is observable collaboration: active reasoning, continuity, evidence that affects decisions, corrections that change the answer, and completion of clearly specified work.
-
-The name expresses the project's motivation. These skills guide behavior; they cannot restore an earlier model version or change model weights.
+**That’s what I mean by *Bring My gpt back*.** I don’t want to switch back to an older model. I want to be able to think out loud with GPT-6.2 and have it take the idea further with me. The two skills below are my attempt to make that happen.
 
 ## The two skills
 
