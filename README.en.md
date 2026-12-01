@@ -1,6 +1,6 @@
 # Bring My gpt back
 
-I want my conversations with GPT-6.2 to have what I valued in GPT-5.5: deeper thinking and an easy back-and-forth.
+Let GPT give answers like this again: “Pick up the box → feel the lid resist → open it → see the device → watch it light up for the first time.”
 
 [中文](README.md) · [Getting started](docs/installation.md) · [Trying the skills](docs/try-it.md) · [Why this project exists](docs/why-this-exists.md) · [Three written cases](docs/cases/README.md)
 

@@ -1,6 +1,6 @@
 # Bring My gpt back
 
-我想在 GPT-6.2 上找回 GPT-5.5 时期的对话体验：它能顺着我的想法再想一步，我们也能自然地聊下去。
+让gpt能再次给出“拿起盒子→阻尼→打开→看到机器→第一次点亮。”这样的答案。
 
 [English](README.en.md) · [开始使用](docs/installation.md) · [试用方法](docs/try-it.md) · [为什么做这个项目](docs/why-this-exists.md) · [三篇文字案例](docs/cases/README.md)
 
